@@ -1,0 +1,38 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: black;
+    font-family: 'Helvetica', sans-serif;
+    color: #0F0F0F; /* Very dark grey initially hidden */
+}
+
+#letter {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 80%;
+    max-width: 600px;
+    transform: translate(-50%, -50%);
+    text-align: left;
+    color: #FFFFFF; /* The “revealed” color will appear via canvas masking */
+    z-index: 1;
+}
+
+#letter h1 {
+    color: #FF0000; /* Red for heading */
+    text-align: center;
+}
+
+#letter p strong {
+    color: #00FF00; /* Green highlights for special words */
+}
+
+canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2; /* Layer on top to hide letter initially */
+}
